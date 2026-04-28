@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Origen Café</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/empresa/Logo.png" alt="Origen Café">
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#productos">Productos</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+            <a href="carrito.html" class="carrito-btn">
+                <span>🛒 Carrito</span>
+                <span id="contador-carrito">0</span>
+            </a>
+            <button class="menu-hamburguesa" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <main class="carrito-container">
+        <h1>Tu Carrito de Compras</h1>
+        
+        <div id="carrito-vacio" class="carrito-vacio">
+            <p>Tu carrito está vacío</p>
+            <a href="index.html#productos" class="btn-volver">Ver Productos</a>
+        </div>
+
+        <div id="carrito-contenido" class="carrito-contenido" style="display: none;">
+            <ul id="lista-carrito" class="lista-carrito"></ul>
+            
+            <div class="carrito-total">
+                <h3>Total: <span id="total-carrito">$0 COP</span></h3>
+                <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar Carrito</button>
+                <button class="btn-comprar" onclick="finalizarCompra()">Finalizar Compra</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>2026 Origen Café. Todos los derechos reservados.</p>
+            <ul class="footer-links">
+                <li><a href="#">Contacto</a></li>
+                <li><a href="#">Términos</a></li>
+                <li><a href="#">Privacidad</a></li>
+            </ul>
+        </div>
+    </footer>
+ 
+    <script src="js/script.js"></script>
+    <script>
+        // corregir 
+        document.addEventListener('DOMContentLoaded', function() {
+            actualizarCarrito();
+        });
+    </script>
+</body>
+</html>

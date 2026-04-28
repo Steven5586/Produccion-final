@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Origen Café - Tienda Online</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="img/empresa/Logo.png" alt="Origen Café">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <a href="carrito.html" class="carrito-btn">
+                <span>🛒 Carrito</span>
+                <span id="contador-carrito">0</span>
+            </a>
+            <button class="menu-hamburguesa" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Origen Café</h1>
+            <p>Los mejores cafés artesanales, directamente de las fincas colombianas a tu taza</p>
+            <a href="#productos" class="btn-hero">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <section id="productos" class="catalogo">
+        <h2>Productos que te pueden interesar</h2>
+        <div class="productos-grid">
+            <div class="card">
+                <img src="img/productos/Cafe negro.jpg" alt="Café Negro">
+                <h3>Café negro mediano</h3>
+                <p class="precio">$200.000 COP</p>
+                <button class="btn-agregar" onclick="agregarProducto('Café negro mediano', 2000)">Agregar al Carrito</button>
+            </div>
+            <div class="card">
+                <img src="img/productos/capuccino.png" alt="Capuccino">
+                <h3>Capuccino mediano</h3>
+                <p class="precio">$250.00 COP</p>
+                <button class="btn-agregar" onclick="agregarProducto('Capuccino mediano', 2500)">Agregar al Carrito</button>
+            </div>
+            <div class="card">
+                <img src="img/productos/Cafe frio.png" alt="Café Frío">
+                <h3>Café frío mediano</h3>
+                <p class="precio">$400.000 COP</p>
+                <button class="btn-agregar" onclick="agregarProducto('Café frío mediano', 4000)">Agregar al Carrito</button>
+            </div>
+            <div class="card">
+                <img src="img/productos/postre.png" alt="Postre">
+                <h3>Postre pequeño</h3>
+                <p class="precio">$300.000 COP</p>
+                <button class="btn-agregar" onclick="agregarProducto('Postre pequeño', 3000)">Agregar al Carrito</button>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="main-footer">
+        <div class="footer-content">
+            <p>2026 Origen Café. Todos los derechos reservados.</p>
+            <ul class="footer-links">
+                <li><a href="#">Contacto</a></li>
+                <li><a href="#">Términos</a></li>
+                <li><a href="#">Privacidad</a></li>
+            </ul>
+        </div>
+    </footer>
+ 
+    <script src="js/script.js"></script>
+</body>
+</html>
